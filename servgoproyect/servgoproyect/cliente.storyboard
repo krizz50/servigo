@@ -1,0 +1,343 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="cliente-tab">
+	<device id="retina6_1" orientation="portrait" appearance="light" />
+	<dependencies>
+		<plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504" />
+		<capability name="Safe area layout guides" minToolsVersion="9.0" />
+		<capability name="System colors in document resources" minToolsVersion="11.0" />
+		<capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0" />
+	</dependencies>
+	<scenes>
+		<scene sceneID="sc-cl-tab">
+			<objects>
+				<tabBarController storyboardIdentifier="ClienteTabBarVC" id="cliente-tab" sceneMemberID="viewController">
+					<tabBar key="tabBar" id="cl-tb" />
+					<connections>
+						<segue destination="cl-nav1" kind="relationship" relationship="viewControllers" id="seg-cl1" />
+						<segue destination="cl-nav2" kind="relationship" relationship="viewControllers" id="seg-cl2" />
+						<segue destination="cl-nav3" kind="relationship" relationship="viewControllers" id="seg-cl3" />
+					</connections>
+				</tabBarController>
+				<placeholder placeholderIdentifier="IBFirstResponder" id="fr-cltab" sceneMemberID="firstResponder" />
+			</objects>
+			<point key="canvasLocation" x="0" y="0" />
+		</scene>
+		<scene sceneID="sc-cl-nav1">
+			<objects>
+				<navigationController id="cl-nav1" sceneMemberID="viewController">
+					<tabBarItem key="tabBarItem" title="Inicio" image="house.fill" id="clti1" />
+					<connections>
+						<segue destination="Y6W-OH-hqX" kind="relationship" relationship="rootViewController" id="seg-clinicio" />
+					</connections>
+				</navigationController>
+				<placeholder placeholderIdentifier="IBFirstResponder" id="fr-cln1" sceneMemberID="firstResponder" />
+			</objects>
+			<point key="canvasLocation" x="500" y="0" />
+		</scene>
+		<scene sceneID="s0d-6b-0kx">
+			<objects>
+				<viewController id="Y6W-OH-hqX" customClass="PanelClienteViewController" customModule="servgoproyect" customModuleProvider="target" sceneMemberID="viewController">
+					<view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+						<rect key="frame" x="0.0" y="0.0" width="414" height="896" />
+						<autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+						<subviews>
+							<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="18" translatesAutoresizingMaskIntoConstraints="NO" id="main-stack">
+								<rect key="frame" x="20" y="116" width="374" height="712" />
+								<subviews>
+									<stackView opaque="NO" contentMode="scaleToFill" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="header-stack">
+										<rect key="frame" x="0.0" y="0.0" width="374" height="40" />
+										<subviews>
+											<view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="avatar-view">
+												<rect key="frame" x="0.0" y="0.0" width="40" height="40" />
+												<subviews>
+													<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="CL" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-avatar-cl">
+														<rect key="frame" x="0.0" y="0.0" width="40" height="40" />
+														<fontDescription key="fontDescription" type="boldSystem" pointSize="14" />
+														<color key="textColor" systemColor="systemGreenColor" />
+														<nil key="highlightedColor" />
+													</label>
+												</subviews>
+												<color key="backgroundColor" red="0.8980392157" green="0.98039215690000003" blue="0.91764705879999997" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+												<constraints>
+													<constraint firstAttribute="bottom" secondItem="lbl-avatar-cl" secondAttribute="bottom" id="b-av" />
+													<constraint firstAttribute="height" constant="40" id="h-av" />
+													<constraint firstItem="lbl-avatar-cl" firstAttribute="leading" secondItem="avatar-view" secondAttribute="leading" id="l-av" />
+													<constraint firstAttribute="trailing" secondItem="lbl-avatar-cl" secondAttribute="trailing" id="t-av" />
+													<constraint firstItem="lbl-avatar-cl" firstAttribute="top" secondItem="avatar-view" secondAttribute="top" id="top-av" />
+													<constraint firstAttribute="width" constant="40" id="w-av" />
+												</constraints>
+												<userDefinedRuntimeAttributes>
+													<userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+														<integer key="value" value="20" />
+													</userDefinedRuntimeAttribute>
+												</userDefinedRuntimeAttributes>
+											</view>
+											<view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="spacer-header">
+												<rect key="frame" x="40" y="0.0" width="12" height="40" />
+												<constraints>
+													<constraint firstAttribute="width" constant="12" id="w-spc" />
+												</constraints>
+											</view>
+											<stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="greeting-stack">
+												<rect key="frame" x="52" y="2" width="252" height="36" />
+												<subviews>
+													<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hola, Usuario 👋" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-saludo">
+														<rect key="frame" x="0.0" y="0.0" width="252" height="21.5" />
+														<fontDescription key="fontDescription" type="boldSystem" pointSize="18" />
+														<nil key="textColor" />
+														<nil key="highlightedColor" />
+													</label>
+													<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Lima, Perú" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-ubicacion">
+														<rect key="frame" x="0.0" y="21.5" width="252" height="14.5" />
+														<fontDescription key="fontDescription" type="system" pointSize="12" />
+														<color key="textColor" systemColor="secondaryLabelColor" />
+														<nil key="highlightedColor" />
+													</label>
+												</subviews>
+											</stackView>
+										</subviews>
+									</stackView>
+									<view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="search-container">
+										<rect key="frame" x="0.0" y="58" width="374" height="46" />
+										<subviews>
+											<textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="🔍 Buscar servicio cerca de ti..." textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="txt-buscar">
+												<rect key="frame" x="16" y="0.0" width="342" height="46" />
+												<fontDescription key="fontDescription" type="system" pointSize="15" />
+												<textInputTraits key="textInputTraits" />
+											</textField>
+										</subviews>
+										<color key="backgroundColor" systemColor="systemGray6Color" />
+										<constraints>
+											<constraint firstAttribute="bottom" secondItem="txt-buscar" secondAttribute="bottom" id="b-txt" />
+											<constraint firstAttribute="height" constant="46" id="h-search" />
+											<constraint firstItem="txt-buscar" firstAttribute="leading" secondItem="search-container" secondAttribute="leading" constant="16" id="l-txt" />
+											<constraint firstItem="txt-buscar" firstAttribute="top" secondItem="search-container" secondAttribute="top" id="t-txt" />
+											<constraint firstAttribute="trailing" secondItem="txt-buscar" secondAttribute="trailing" constant="16" id="tr-txt" />
+										</constraints>
+										<userDefinedRuntimeAttributes>
+											<userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+												<integer key="value" value="23" />
+											</userDefinedRuntimeAttribute>
+										</userDefinedRuntimeAttributes>
+									</view>
+									<mapView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" mapType="standard" translatesAutoresizingMaskIntoConstraints="NO" id="mapa-servicios">
+										<rect key="frame" x="0.0" y="122" width="374" height="150" />
+										<constraints>
+											<constraint firstAttribute="height" constant="150" id="h-map" />
+										</constraints>
+										<userDefinedRuntimeAttributes>
+											<userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+												<integer key="value" value="15" />
+											</userDefinedRuntimeAttribute>
+										</userDefinedRuntimeAttributes>
+									</mapView>
+									<label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="CERCA DE TI" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-cerca">
+										<rect key="frame" x="0.0" y="290" width="374" height="14.5" />
+										<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12" />
+										<color key="textColor" systemColor="secondaryLabelColor" />
+										<nil key="highlightedColor" />
+									</label>
+									<tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="130" estimatedRowHeight="-1" sectionHeaderHeight="-1" sectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="tabla-proveedores">
+										<rect key="frame" x="0.0" y="322" width="374" height="390" />
+										<color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+										<prototypes>
+											<tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="CeldaProveedor" rowHeight="130" id="celda-pro">
+												<rect key="frame" x="0.0" y="50" width="374" height="130" />
+												<autoresizingMask key="autoresizingMask" />
+												<tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="celda-pro" id="cont-pro">
+													<rect key="frame" x="0.0" y="0.0" width="374" height="130" />
+													<autoresizingMask key="autoresizingMask" />
+													<subviews>
+														<view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="card-view">
+															<rect key="frame" x="4" y="6" width="366" height="118" />
+															<subviews>
+																<label opaque="NO" userInteractionEnabled="NO" tag="100" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Proveedor — Categoría" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-nombre">
+																	<rect key="frame" x="16" y="16" width="250" height="18" />
+																	<fontDescription key="fontDescription" type="boldSystem" pointSize="15" />
+																	<nil key="textColor" />
+																	<nil key="highlightedColor" />
+																</label>
+																<label opaque="NO" userInteractionEnabled="NO" tag="101" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="⭐️ 4.8  • Distrito" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-datos">
+																	<rect key="frame" x="16" y="38" width="220" height="14.5" />
+																	<fontDescription key="fontDescription" type="system" pointSize="12" />
+																	<color key="textColor" systemColor="secondaryLabelColor" />
+																	<nil key="highlightedColor" />
+																</label>
+																<label opaque="NO" userInteractionEnabled="NO" tag="102" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="S/ 80" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-precio">
+																	<rect key="frame" x="294" y="16" width="60" height="19.5" />
+																	<constraints>
+																		<constraint firstAttribute="width" constant="60" id="w-prc" />
+																	</constraints>
+																	<fontDescription key="fontDescription" type="boldSystem" pointSize="16" />
+																	<nil key="textColor" />
+																	<nil key="highlightedColor" />
+																</label>
+																<stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="btn-stack">
+																	<rect key="frame" x="12" y="68" width="342" height="38" />
+																	<subviews>
+																		<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btn-contact">
+																			<rect key="frame" x="0.0" y="0.0" width="165" height="38" />
+																			<color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+																			<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="14" />
+																			<state key="normal" title="Contactar">
+																				<color key="titleColor" systemColor="labelColor" />
+																			</state>
+																			<userDefinedRuntimeAttributes>
+																				<userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+																					<integer key="value" value="10" />
+																				</userDefinedRuntimeAttribute>
+																				<userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth">
+																					<integer key="value" value="1" />
+																				</userDefinedRuntimeAttribute>
+																			</userDefinedRuntimeAttributes>
+																		</button>
+																		<button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="btn-perfil">
+																			<rect key="frame" x="177" y="0.0" width="165" height="38" />
+																			<color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+																			<fontDescription key="fontDescription" type="system" weight="semibold" pointSize="14" />
+																			<state key="normal" title="Ver perfil">
+																				<color key="titleColor" systemColor="labelColor" />
+																			</state>
+																			<userDefinedRuntimeAttributes>
+																				<userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+																					<integer key="value" value="10" />
+																				</userDefinedRuntimeAttribute>
+																				<userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth">
+																					<integer key="value" value="1" />
+																				</userDefinedRuntimeAttribute>
+																			</userDefinedRuntimeAttributes>
+																		</button>
+																	</subviews>
+																	<constraints>
+																		<constraint firstAttribute="height" constant="38" id="h-bs" />
+																	</constraints>
+																</stackView>
+															</subviews>
+															<color key="backgroundColor" systemColor="systemBackgroundColor" />
+															<constraints>
+																<constraint firstAttribute="bottom" secondItem="btn-stack" secondAttribute="bottom" constant="12" id="b-bs" />
+																<constraint firstItem="btn-stack" firstAttribute="leading" secondItem="card-view" secondAttribute="leading" constant="12" id="l-bs" />
+																<constraint firstItem="lbl-datos" firstAttribute="leading" secondItem="card-view" secondAttribute="leading" constant="16" id="l-dat" />
+																<constraint firstItem="lbl-nombre" firstAttribute="top" secondItem="card-view" secondAttribute="top" constant="16" id="t-nom" />
+																<constraint firstItem="lbl-precio" firstAttribute="top" secondItem="card-view" secondAttribute="top" constant="16" id="t-prc" />
+																<constraint firstAttribute="trailing" secondItem="btn-stack" secondAttribute="trailing" constant="12" id="tr-bs" />
+																<constraint firstAttribute="trailing" secondItem="lbl-precio" secondAttribute="trailing" constant="12" id="tr-prc" />
+																<constraint firstItem="lbl-datos" firstAttribute="top" secondItem="lbl-nombre" secondAttribute="bottom" constant="4" id="t-dat" />
+															</constraints>
+															<userDefinedRuntimeAttributes>
+																<userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+																	<integer key="value" value="16" />
+																</userDefinedRuntimeAttribute>
+																<userDefinedRuntimeAttribute type="number" keyPath="layer.borderWidth">
+																	<integer key="value" value="1" />
+																</userDefinedRuntimeAttribute>
+															</userDefinedRuntimeAttributes>
+														</view>
+													</subviews>
+													<color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+													<constraints>
+														<constraint firstAttribute="bottom" secondItem="card-view" secondAttribute="bottom" constant="6" id="b-cv" />
+														<constraint firstItem="card-view" firstAttribute="leading" secondItem="cont-pro" secondAttribute="leading" constant="4" id="l-cv" />
+														<constraint firstItem="card-view" firstAttribute="top" secondItem="cont-pro" secondAttribute="top" constant="6" id="t-cv" />
+														<constraint firstAttribute="trailing" secondItem="card-view" secondAttribute="trailing" constant="4" id="tr-cv" />
+													</constraints>
+												</tableViewCellContentView>
+												<color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+											</tableViewCell>
+										</prototypes>
+									</tableView>
+								</subviews>
+							</stackView>
+						</subviews>
+						<viewLayoutGuide key="safeArea" id="vDu-zF-Fre" />
+						<color key="backgroundColor" red="0.97647058819999999" green="0.98039215690000003" blue="0.98823529409999999" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+						<constraints>
+							<constraint firstItem="vDu-zF-Fre" firstAttribute="bottom" secondItem="main-stack" secondAttribute="bottom" id="bot-main" />
+							<constraint firstItem="main-stack" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="20" id="lead-main" />
+							<constraint firstItem="main-stack" firstAttribute="top" secondItem="vDu-zF-Fre" secondAttribute="top" constant="20" id="top-main" />
+							<constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="main-stack" secondAttribute="trailing" constant="20" id="trail-main" />
+						</constraints>
+					</view>
+					<connections>
+						<outlet property="buscarTextField" destination="txt-buscar" id="conn-bus" />
+						<outlet property="mapaServicios" destination="mapa-servicios" id="conn-map" />
+						<outlet property="saludoLabel" destination="lbl-saludo" id="conn-sal" />
+						<outlet property="tablaServiciosCercanos" destination="tabla-proveedores" id="conn-tab" />
+					</connections>
+				</viewController>
+				<placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder" />
+			</objects>
+			<point key="canvasLocation" x="500" y="400" />
+		</scene>
+		<scene sceneID="sc-cl-nav2">
+			<objects>
+				<navigationController id="cl-nav2" sceneMemberID="viewController">
+					<tabBarItem key="tabBarItem" title="Favoritos" image="heart.fill" id="clti2" />
+					<connections>
+						<segue destination="cl-favs-vc" kind="relationship" relationship="rootViewController" id="seg-clfavs" />
+					</connections>
+				</navigationController>
+				<placeholder placeholderIdentifier="IBFirstResponder" id="fr-cln2" sceneMemberID="firstResponder" />
+			</objects>
+			<point key="canvasLocation" x="1000" y="0" />
+		</scene>
+		<scene sceneID="sc-cl-favs">
+			<objects>
+				<viewController id="cl-favs-vc" customClass="FavoritosViewController" customModule="servgoproyect" customModuleProvider="target" sceneMemberID="viewController">
+					<view key="view" contentMode="scaleToFill" id="cf-v">
+						<rect key="frame" x="0" y="0" width="414" height="896" />
+						<autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+						<color key="backgroundColor" systemColor="systemGroupedBackgroundColor" />
+					</view>
+				</viewController>
+				<placeholder placeholderIdentifier="IBFirstResponder" id="fr-cfavs" sceneMemberID="firstResponder" />
+			</objects>
+			<point key="canvasLocation" x="1000" y="400" />
+		</scene>
+		<scene sceneID="sc-cl-nav3">
+			<objects>
+				<navigationController id="cl-nav3" sceneMemberID="viewController">
+					<tabBarItem key="tabBarItem" title="Perfil" image="person.fill" id="clti3" />
+					<connections>
+						<segue destination="cl-perfil-vc" kind="relationship" relationship="rootViewController" id="seg-clperfil" />
+					</connections>
+				</navigationController>
+				<placeholder placeholderIdentifier="IBFirstResponder" id="fr-cln3" sceneMemberID="firstResponder" />
+			</objects>
+			<point key="canvasLocation" x="1500" y="0" />
+		</scene>
+		<scene sceneID="sc-cl-perfil">
+			<objects>
+				<viewController id="cl-perfil-vc" customClass="PerfilClienteViewController" customModule="servgoproyect" customModuleProvider="target" sceneMemberID="viewController">
+					<view key="view" contentMode="scaleToFill" id="cp-v">
+						<rect key="frame" x="0" y="0" width="414" height="896" />
+						<autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES" />
+						<color key="backgroundColor" systemColor="systemGroupedBackgroundColor" />
+					</view>
+				</viewController>
+				<placeholder placeholderIdentifier="IBFirstResponder" id="fr-cperfil" sceneMemberID="firstResponder" />
+			</objects>
+			<point key="canvasLocation" x="1500" y="400" />
+		</scene>
+	</scenes>
+	<resources>
+		<systemColor name="labelColor">
+			<color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+		</systemColor>
+		<systemColor name="secondaryLabelColor">
+			<color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB" />
+		</systemColor>
+		<systemColor name="systemBackgroundColor">
+			<color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace" />
+		</systemColor>
+		<systemColor name="systemGray6Color">
+			<color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+		</systemColor>
+		<systemColor name="systemGreenColor">
+			<color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+		</systemColor>
+		<systemColor name="systemGroupedBackgroundColor">
+			<color red="0.94901960784313721" green="0.94901960784313721" blue="0.96862745098039216" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+		</systemColor>
+	</resources>
+</document>

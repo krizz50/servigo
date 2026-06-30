@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="21507" systemVersion="22F82" minimumToolsVersion="automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="CDUsuario" representedClassName="CDUsuario" syncable="YES" codeGenerationType="class">
+        <attribute name="activo"    optional="YES" attributeType="Boolean"   usesScalarValueType="YES"/>
+        <attribute name="email"     optional="YES" attributeType="String"/>
+        <attribute name="fechaAlta" optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="id"        optional="YES" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="nombre"    optional="YES" attributeType="String"/>
+        <attribute name="rol"       optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="CDServicio" representedClassName="CDServicio" syncable="YES" codeGenerationType="class">
+        <attribute name="activo"           optional="YES" attributeType="Boolean"  usesScalarValueType="YES"/>
+        <attribute name="categoria"        optional="YES" attributeType="String"/>
+        <attribute name="descripcion"      optional="YES" attributeType="String"/>
+        <attribute name="distrito"         optional="YES" attributeType="String"/>
+        <attribute name="fechaAlta"        optional="YES" attributeType="Date"    usesScalarValueType="NO"/>
+        <attribute name="id"               optional="YES" attributeType="UUID"    usesScalarValueType="NO"/>
+        <attribute name="precio"           optional="YES" attributeType="Double"  usesScalarValueType="YES"/>
+        <attribute name="proveedorNombre"  optional="YES" attributeType="String"/>
+        <attribute name="rating"           optional="YES" attributeType="Double"  usesScalarValueType="YES"/>
+        <attribute name="titulo"           optional="YES" attributeType="String"/>
+    </entity>
+    <entity name="CDReseña" representedClassName="CDReseña" syncable="YES" codeGenerationType="class">
+        <attribute name="clienteNombre" optional="YES" attributeType="String"/>
+        <attribute name="comentario"    optional="YES" attributeType="String"/>
+        <attribute name="estrellas"     optional="YES" attributeType="Integer 16" usesScalarValueType="YES"/>
+        <attribute name="fecha"         optional="YES" attributeType="Date"    usesScalarValueType="NO"/>
+        <attribute name="id"            optional="YES" attributeType="UUID"    usesScalarValueType="NO"/>
+        <attribute name="servicioID"    optional="YES" attributeType="UUID"    usesScalarValueType="NO"/>
+    </entity>
+    <entity name="CDFavorito" representedClassName="CDFavorito" syncable="YES" codeGenerationType="class">
+        <attribute name="fecha"      optional="YES" attributeType="Date" usesScalarValueType="NO"/>
+        <attribute name="id"         optional="YES" attributeType="UUID" usesScalarValueType="NO"/>
+        <attribute name="servicioID" optional="YES" attributeType="UUID" usesScalarValueType="NO"/>
+    </entity>
+    <entity name="CDReserva" representedClassName="CDReserva" syncable="YES" codeGenerationType="class">
+        <attribute name="id"               optional="YES" attributeType="UUID"      usesScalarValueType="NO"/>
+        <attribute name="servicioID"       optional="YES" attributeType="UUID"      usesScalarValueType="NO"/>
+        <attribute name="servicioTitulo"   optional="YES" attributeType="String"/>
+        <attribute name="proveedorNombre"  optional="YES" attributeType="String"/>
+        <attribute name="clienteNombre"    optional="YES" attributeType="String"/>
+        <attribute name="clienteEmail"     optional="YES" attributeType="String"/>
+        <attribute name="fecha"            optional="YES" attributeType="Date"      usesScalarValueType="NO"/>
+        <attribute name="hora"             optional="YES" attributeType="String"/>
+        <attribute name="precio"           optional="YES" attributeType="Double"    usesScalarValueType="YES"/>
+        <attribute name="igv"              optional="YES" attributeType="Double"    usesScalarValueType="YES"/>
+        <attribute name="total"            optional="YES" attributeType="Double"    usesScalarValueType="YES"/>
+        <attribute name="estado"           optional="YES" attributeType="String"/>
+        <attribute name="fechaCreacion"    optional="YES" attributeType="Date"      usesScalarValueType="NO"/>
+    </entity>
+</model>
